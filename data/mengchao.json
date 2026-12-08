@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:47:43.944Z",
+  "lastUpdated": "2026-12-08T08:48:49.432Z",
   "teams": {
     "赤峰": {
       "name": "赤峰队",
@@ -133,6 +133,17 @@
       "rank": 3
     },
     {
+      "team": "鄂尔多斯",
+      "played": 9,
+      "won": 4,
+      "drawn": 4,
+      "lost": 1,
+      "gf": 15,
+      "ga": 5,
+      "pts": 16,
+      "rank": 4
+    },
+    {
       "team": "阿拉善盟",
       "played": 8,
       "won": 4,
@@ -141,17 +152,6 @@
       "gf": 11,
       "ga": 8,
       "pts": 14,
-      "rank": 4
-    },
-    {
-      "team": "鄂尔多斯",
-      "played": 8,
-      "won": 3,
-      "drawn": 4,
-      "lost": 1,
-      "gf": 13,
-      "ga": 5,
-      "pts": 13,
       "rank": 5
     },
     {
@@ -189,12 +189,12 @@
     },
     {
       "team": "兴安盟",
-      "played": 6,
+      "played": 7,
       "won": 1,
       "drawn": 2,
-      "lost": 3,
+      "lost": 4,
       "gf": 3,
-      "ga": 9,
+      "ga": 11,
       "pts": 5,
       "rank": 9
     },
@@ -709,9 +709,9 @@
       "date": "2026-06-28",
       "time": "16:00",
       "venue": "兴安盟体育场",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false
+      "homeScore": 0,
+      "awayScore": 2,
+      "finished": true
     },
     {
       "id": "mc41",
