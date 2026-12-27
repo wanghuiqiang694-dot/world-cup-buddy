@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:48:49.432Z",
+  "lastUpdated": "2026-12-27T03:03:27.591Z",
   "teams": {
     "赤峰": {
       "name": "赤峰队",
@@ -111,6 +111,17 @@
       "rank": 1
     },
     {
+      "team": "包头",
+      "played": 10,
+      "won": 6,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 14,
+      "ga": 7,
+      "pts": 20,
+      "rank": 2
+    },
+    {
       "team": "通辽",
       "played": 9,
       "won": 4,
@@ -118,17 +129,6 @@
       "lost": 0,
       "gf": 13,
       "ga": 6,
-      "pts": 17,
-      "rank": 2
-    },
-    {
-      "team": "包头",
-      "played": 9,
-      "won": 5,
-      "drawn": 2,
-      "lost": 2,
-      "gf": 13,
-      "ga": 7,
       "pts": 17,
       "rank": 3
     },
@@ -178,12 +178,12 @@
     },
     {
       "team": "呼和浩特",
-      "played": 9,
+      "played": 10,
       "won": 1,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "gf": 9,
-      "ga": 14,
+      "ga": 15,
       "pts": 7,
       "rank": 8
     },
@@ -685,9 +685,9 @@
       "date": "2026-06-27",
       "time": "19:30",
       "venue": "包头市奥体中心足球场",
-      "homeScore": null,
-      "awayScore": null,
-      "finished": false
+      "homeScore": 1,
+      "awayScore": 0,
+      "finished": true
     },
     {
       "id": "mc39",
